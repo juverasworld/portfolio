@@ -28,7 +28,7 @@ const Footer = () => {
           >
             coded
           </Link>
-          &nbsp;by Vera
+          &nbsp;by Obasi Vera
         </Typography>
       </div>
     </footer>

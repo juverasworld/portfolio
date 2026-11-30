@@ -5,6 +5,7 @@ import SkillsSection from '@/components/sections/skills';
 import ExperienceSection from '@/components/sections/experiences';
 import TestimonialsSection from '@/components/sections/testimonials';
 import WorkSection from '@/components/sections/work';
+import FaqSection from '@/components/sections/faq';
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       <WorkSection />
       <ExperienceSection />
       <TestimonialsSection />
+      <FaqSection />
       <ContactSection />
     </>
   );

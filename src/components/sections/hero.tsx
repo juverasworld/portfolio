@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { MapPin } from 'lucide-react';
 
-import SagarHeadshot from '/public/images/1.jpg';
+import VeraHeadshot from '/public/images/1.jpg';
 import SocialIcons from '@/components/data-display/social-icons';
 import Typography from '@/components/general/typography';
 import Container from '@/components/layout/container';
@@ -14,8 +14,8 @@ const HeroSection = () => {
         <div className="flex items-center justify-center md:order-last md:flex-grow md:justify-end">
           <div className="relative h-[300px] w-[280px] md:h-[360px] md:w-[320px]">
             <Image
-              src={SagarHeadshot}
-              alt="Headshot of Sagar"
+              src={VeraHeadshot}
+              alt="Obasi Vera, web developer and ZanoveTech founder"
               className="absolute z-10 h-[280px] w-[240px] border-8 border-gray max-md:left-5 md:left-0 md:top-0 md:h-[320px] md:w-[280px]"
               style={{ objectFit: "cover" }}
             ></Image>
@@ -27,21 +27,21 @@ const HeroSection = () => {
         <div className="flex max-w-3xl flex-grow flex-col justify-center gap-8 md:order-first md:items-start md:justify-center 2xl:gap-12">
           <div className="flex flex-col gap-2">
             <Typography variant="h1">
-              Hi, I&apos;m Vera{" "}
+              I&apos;m Obasi Vera{" "}
               <span className="inline-block animate-waving-hand">👋</span>
             </Typography>
             <Typography>
-              I&apos;m skilled in HTML, CSS, JavaScript, React, Tailwind CSS,
-              TypeScript, Next.js, Git & GitHub. I&apos;m especially drawn to
-              JavaScript and love building in its ecosystem. My goal is to not
-              just build, but to build useful — platforms that make people&apos;s
-              lives easier and businesses more efficient
+              I&apos;m a Nigerian web developer and product builder. I create
+              thoughtful, high-performing websites and digital products that
+              make it easier for businesses and startups to earn trust, serve
+              people, and grow. I lead ZanoveTech, where we bring web
+              development, product design, and practical AI solutions together.
             </Typography>
           </div>
           <div className="flex flex-col gap-2">
             <div className="flex gap-2">
               <MapPin className="stroke-gray-600" />
-              <Typography>Vera, Nigeria</Typography>
+              <Typography>Abuja, Nigeria</Typography>
             </div>
 
             <div className="flex items-center gap-2">

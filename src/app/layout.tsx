@@ -7,6 +7,7 @@ import './globals.css';
 import Header from '@/components/layout/header';
 import { Providers } from '@/lib/providers';
 import Footer from '@/components/layout/footer';
+import { faqSchema } from '@/components/sections/faq';
 
 const montserrat = Montserrat({
   subsets: ['latin'],
@@ -14,18 +15,26 @@ const montserrat = Montserrat({
   variable: '--font-montserrat',
 })
 
-const title = 'Obasi Ifebuche Vera | Frontend  Developer';
+const title = 'Obasi Vera | Web Developer, Product Builder & ZanoveTech Founder';
 const description =
-  "I'm skilled in HTML, CSS, JavaScript, React, Tailwind CSS, TypeScript, Next.js, Git & GitHub. I'm especially drawn to JavaScript and love building in its ecosystem. My goal is to not just build, but to build useful — platforms that make people's lives easier and businesses more efficient";
-// const url = 'https://sagarshah.dev';
-const url = "https://obasi-vera.vercel.app/";
+  'Obasi Vera is a Nigerian web developer and product builder who creates clear, useful websites and digital products for businesses and startups. Founder of ZanoveTech.';
+const url = 'https://obasi-vera.vercel.app';
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),
   title,
   description,
-  keywords: ["Frontend Developer", "React Developer", "Next.js Developer"],
-  creator: "Obasi Ifebuche Vera",
+  applicationName: 'Obasi Vera',
+  authors: [{ name: 'Obasi Vera', url }],
+  keywords: [
+    'Obasi Vera', 'Obasi Ifebuche Vera', 'Obasi Vera web developer',
+    'Nigerian web developer', 'frontend developer Nigeria', 'React developer',
+    'Next.js developer', 'website development for businesses',
+    'AI-powered digital solutions', 'ZanoveTech',
+  ],
+  creator: 'Obasi Vera',
+  publisher: 'Obasi Vera',
+  alternates: { canonical: '/' },
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "white" },
     { media: "(prefers-color-scheme: dark)", color: "black" },
@@ -35,10 +44,11 @@ export const metadata: Metadata = {
     url,
     title,
     description,
-    siteName: title,
+    siteName: 'Obasi Vera',
     images: [
       {
-        url: "/images/1.jpg",
+        url: '/images/1.jpg',
+        alt: 'Obasi Vera, Nigerian web developer and founder of ZanoveTech',
       },
     ],
   },
@@ -46,8 +56,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    creator: "@vera_ifebuche",
-    images: "/1.jpg",
+    creator: '@vera_ifebuche',
+    images: '/images/1.jpg',
   },
   icons: {
     icon: "/images/logo.svg",
@@ -58,6 +68,57 @@ export const metadata: Metadata = {
 
 const googleAnalyticsId = process.env.GOOGLE_ANALYTICS_ID;
 
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Obasi Vera',
+  alternateName: ['Obasi Ifebuche Vera', 'Vera Obasi'],
+  url,
+  image: `${url}/images/1.jpg`,
+  jobTitle: 'Web Developer and Product Builder',
+  description,
+  email: 'ifebucheveraobasi@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Abuja',
+    addressCountry: 'NG',
+  },
+  worksFor: {
+    '@type': 'Organization',
+    '@id': 'https://zanovetech.vercel.app/#organization',
+    name: 'ZanoveTech',
+    url: 'https://zanovetech.vercel.app',
+  },
+  knowsAbout: [
+    'Web development',
+    'Frontend development',
+    'React',
+    'Next.js',
+    'Product design',
+    'User experience',
+    'Artificial intelligence',
+    'Digital products for businesses',
+  ],
+  sameAs: [
+    'https://www.linkedin.com/in/obasivera',
+    'https://github.com/juverasworld',
+    'https://x.com/vera_ifebuche',
+    'https://zanovetech.vercel.app',
+  ],
+};
+
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://zanovetech.vercel.app/#organization',
+  name: 'ZanoveTech',
+  url: 'https://zanovetech.vercel.app',
+  description:
+    'ZanoveTech helps businesses with modern websites, digital solutions, and practical AI integrations.',
+  founder: { '@type': 'Person', name: 'Obasi Vera', url },
+  sameAs: [url],
+};
+
 export default function RootLayout({
   children,
 }: {
@@ -67,6 +128,21 @@ export default function RootLayout({
     <html lang="en" className="!scroll-smooth" suppressHydrationWarning>
     
       <body className={`${montserrat.className} bg-gray text-gray-600 antialiased`}>
+        <Script
+          id="obasi-vera-person-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        />
+        <Script
+          id="zanovetech-organization-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
+        <Script
+          id="obasi-vera-faq-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
         <Providers>
           <Header />
           <main className="flex min-h-screen w-full flex-col">{children}</main>
