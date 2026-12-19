@@ -107,6 +107,19 @@ export const SOCIAL_LINKS = [
   },
 ];
 
+export const PROFILE_LINKS = [
+  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/obasivera/' },
+  { label: 'GitHub', url: 'https://github.com/juverasworld' },
+  { label: 'X (Twitter)', url: 'https://x.com/vera_ifebuche' },
+  { label: 'Sessionize', url: 'https://sessionize.com/Obasi-vera' },
+  { label: 'ZanoveTech', url: 'https://zanovetech.vercel.app/' },
+  { label: 'ZanoveTech Founder Profile', url: 'https://zanovetech.vercel.app/founder' },
+  { label: 'Hirelyze AI', url: 'https://hirelyze-ai.vercel.app/' },
+  { label: 'ZanoveTech on TechBehemoths', url: 'https://techbehemoths.com/company/zanovetech' },
+  { label: 'ZanoveTech on The Manifest', url: 'https://themanifest.com/company/zanovetech' },
+  { label: 'ZanoveTech on Clutch', url: 'https://clutch.co/profile/zanovetech' },
+];
+
 export const TECHNOLOGIES: TechDetails[] = [
   {
     label: "Javascript",

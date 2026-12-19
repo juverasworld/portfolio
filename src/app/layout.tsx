@@ -15,9 +15,9 @@ const montserrat = Montserrat({
   variable: '--font-montserrat',
 })
 
-const title = 'Obasi Vera | Web Developer, Product Builder & ZanoveTech Founder';
+const title = 'Obasi Vera | Web Developer, Software Engineer & ZanoveTech Founder';
 const description =
-  'Obasi Vera is a Nigerian web developer and product builder who creates clear, useful websites and digital products for businesses and startups. Founder of ZanoveTech.';
+  'Obasi Vera is a Nigeria-focused web developer, software engineer, writer, and founder of ZanoveTech. He builds business websites, software, digital products, and practical AI and automation solutions, and created Hirelyze AI.';
 const url = 'https://obasi-vera.vercel.app';
 
 export const metadata: Metadata = {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Obasi Vera', url }],
   keywords: [
     'Obasi Vera', 'Obasi Ifebuche Vera', 'Obasi Vera web developer',
-    'Nigerian web developer', 'frontend developer Nigeria', 'React developer',
+    'software engineer', 'writer', 'Nigerian web developer', 'frontend developer Nigeria', 'React developer',
     'Next.js developer', 'website development for businesses',
     'AI-powered digital solutions', 'ZanoveTech',
   ],
@@ -75,7 +75,7 @@ const personSchema = {
   alternateName: ['Obasi Ifebuche Vera', 'Vera Obasi'],
   url,
   image: `${url}/images/1.jpg`,
-  jobTitle: 'Web Developer and Product Builder',
+  jobTitle: 'Web Developer, Software Engineer, and Writer',
   description,
   email: 'ifebucheveraobasi@gmail.com',
   address: {
@@ -97,13 +97,22 @@ const personSchema = {
     'Product design',
     'User experience',
     'Artificial intelligence',
+    'Automation',
+    'Software engineering',
+    'Technical writing',
     'Digital products for businesses',
   ],
   sameAs: [
-    'https://www.linkedin.com/in/obasivera',
+    'https://www.linkedin.com/in/obasivera/',
     'https://github.com/juverasworld',
     'https://x.com/vera_ifebuche',
     'https://zanovetech.vercel.app',
+    'https://zanovetech.vercel.app/founder',
+    'https://sessionize.com/Obasi-vera',
+    'https://hirelyze-ai.vercel.app/',
+    'https://techbehemoths.com/company/zanovetech',
+    'https://themanifest.com/company/zanovetech',
+    'https://clutch.co/profile/zanovetech',
   ],
 };
 
@@ -116,7 +125,11 @@ const organizationSchema = {
   description:
     'ZanoveTech helps businesses with modern websites, digital solutions, and practical AI integrations.',
   founder: { '@type': 'Person', name: 'Obasi Vera', url },
-  sameAs: [url],
+  sameAs: [
+    'https://techbehemoths.com/company/zanovetech',
+    'https://themanifest.com/company/zanovetech',
+    'https://clutch.co/profile/zanovetech',
+  ],
 };
 
 export default function RootLayout({

@@ -6,17 +6,22 @@ const faqs = [
   {
     question: 'Who is Obasi Vera?',
     answer:
-      'Obasi Vera is a Nigerian web developer and product builder based in Abuja. Obasi creates user-focused websites and digital products and leads ZanoveTech.',
+      'Obasi Vera is a Nigeria-focused web developer, software engineer, and writer. He founded ZanoveTech and built Hirelyze AI.',
   },
   {
     question: 'What does Obasi Vera do?',
     answer:
-      'Obasi Vera works on website and web application development, product design, frontend engineering, and practical AI integrations for businesses and startups.',
+      'Obasi Vera builds business websites, software, digital products, and practical AI and automation solutions through his work as a web developer and software engineer.',
   },
   {
     question: 'What is ZanoveTech?',
     answer:
-      'ZanoveTech is the digital solutions brand led by Obasi Vera. It helps businesses move forward with modern websites, digital products, and practical AI solutions.',
+      'ZanoveTech is a Nigeria-focused digital studio founded by Obasi Vera. It builds business websites, software, digital products, and practical AI and automation solutions.',
+  },
+  {
+    question: 'What is Hirelyze AI?',
+    answer:
+      'Hirelyze AI is an AI-powered resume optimization product founded and built by Obasi Vera.',
   },
   {
     question: 'Where is Obasi Vera based?',

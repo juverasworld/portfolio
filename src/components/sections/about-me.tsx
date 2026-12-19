@@ -5,7 +5,7 @@ import Tag from '@/components/data-display/tag';
 import Container from '@/components/layout/container';
 import Typography from '@/components/general/typography';
 import Link from '@/components/navigation/link';
-import { EXTERNAL_LINKS } from '@/lib/data';
+import { PROFILE_LINKS } from '@/lib/data';
 
 const AboutMeSection = () => {
   return (
@@ -28,23 +28,32 @@ const AboutMeSection = () => {
         </div>
 
         <div className="flex max-w-xl flex-col gap-6">
-          <Typography variant="h3">Meet Obasi Vera: the builder behind ZanoveTech</Typography>
+          <Typography variant="h2">About Obasi Vera</Typography>
           <Typography>
-            I&apos;m a business-minded web developer and product builder who cares about the person on the other side of the screen. I work across product design and development to turn business challenges into simple, useful digital experiences. My work spans responsive websites, web applications, user-focused interfaces, and practical AI integrations, with a focus on clarity, performance, accessibility, and outcomes that matter to people.
+            I&apos;m Obasi Vera, a Nigeria-focused web developer, software engineer, and writer. I turn ideas and business problems into useful digital products, from business websites and software to practical AI and automation solutions. I care about clear communication, thoughtful user experiences, and technology that helps people and businesses move forward.
           </Typography>
           <Typography>
-            I build with modern tools including React, Next.js, TypeScript, Tailwind CSS, and animation libraries. I enjoy joining the dots from an early product idea to a polished, working experience—and I keep learning as the web and its tools evolve.
+            I founded <Link noCustomization externalLink withUnderline href="https://zanovetech.vercel.app/" rel="noopener noreferrer">ZanoveTech</Link>, a Nigeria-focused digital studio building business websites, software, digital products, and practical AI and automation solutions. I also founded and built <Link noCustomization externalLink withUnderline href="https://hirelyze-ai.vercel.app/" rel="noopener noreferrer">Hirelyze AI</Link>, an AI-powered resume optimization product.
           </Typography>
           <Typography>
-            I believe a website should do more than look good: it should make the offer easy to understand, help visitors feel confident, and give them a clear next step. That product-first approach is part of how I lead{' '}
-            <Link noCustomization externalLink withUnderline href="https://zanovetech.vercel.app">ZanoveTech</Link>, a digital solutions brand helping businesses move forward with web development, design, and practical AI.
+            My approach is warm, practical, and product-minded: make the offer easy to understand, make the experience useful, and give people a clear next step. I work with modern web technologies including React, Next.js, TypeScript, and Tailwind CSS.
           </Typography>
           <Typography>
-            Outside the build, I like following early-stage products and sharing practical thoughts about websites, user experience, and growing a digital presence. Connect with me on{' '}
-            <Link noCustomization externalLink withUnderline href={EXTERNAL_LINKS.LINKEDIN}>LinkedIn</Link>{' '}
-            or explore my work on{' '}
-            <Link noCustomization externalLink withUnderline href={EXTERNAL_LINKS.GITHUB}>GitHub</Link>.
+            Outside the build, I write and share ideas about technology, products, and building useful digital experiences. Find me online:
           </Typography>
+          <div aria-label="Find Obasi Vera online" className="grid gap-3 sm:grid-cols-2">
+            {PROFILE_LINKS.map(({ label, url }) => (
+              <a
+                key={label}
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-lg border border-gray-200 px-4 py-3 font-medium text-gray-700 underline-offset-4 transition-colors hover:bg-gray-100 hover:text-gray-900 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900"
+              >
+                {label}<span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            ))}
+          </div>
           <Typography>A few quick details</Typography>
           <div className="flex flex-col gap-2 md:flex-row md:gap-6">
             <ul className="flex list-inside list-disc flex-col gap-2">

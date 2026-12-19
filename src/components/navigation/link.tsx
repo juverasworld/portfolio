@@ -4,6 +4,7 @@ import NextLink, { LinkProps as NextLinkProps } from 'next/link';
 import { mergeClasses } from '@/lib/utils';
 
 interface LinkProps extends NextLinkProps {
+  rel?: string;
   className?: string;
   children?: React.ReactNode;
   noCustomization?: boolean;
