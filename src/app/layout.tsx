@@ -34,6 +34,9 @@ export const metadata: Metadata = {
   ],
   creator: 'Obasi Vera',
   publisher: 'Obasi Vera',
+  verification: {
+    google: 'Z1rbCX8T_WfYfE_uLcgIFZVqsTPcdF8znA0PuYP5aeY',
+  },
   alternates: { canonical: '/' },
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "white" },
