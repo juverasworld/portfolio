@@ -25,6 +25,8 @@ const Logo = () => (
   </Typography>
 );
 
+const navHref = (href: string) => (href.startsWith('#') ? `/${href}` : href);
+
 const Header = () => {
   const scrolled = useScroll(40);
   const [isOpen, setIsOpen] = useState(false);
@@ -52,7 +54,7 @@ const Header = () => {
           <ul className="flex list-none items-center gap-6">
             {NAV_LINKS.map((link, index) => (
               <li key={index}>
-                <Link href={link.href}>{link.label}</Link>
+                <Link href={navHref(link.href)}>{link.label}</Link>
               </li>
             ))}
           </ul>
@@ -83,7 +85,7 @@ const Header = () => {
                 {NAV_LINKS.map((link, index) => (
                   <li key={index}>
                     <Link
-                      href={link.href}
+                      href={navHref(link.href)}
                       onClick={() => {
                         const timeoutId = setTimeout(() => {
                           setIsOpen(false);

@@ -7,7 +7,6 @@ import './globals.css';
 import Header from '@/components/layout/header';
 import { Providers } from '@/lib/providers';
 import Footer from '@/components/layout/footer';
-import { faqSchema } from '@/components/sections/faq';
 
 const montserrat = Montserrat({
   subsets: ['latin'],
@@ -153,11 +152,6 @@ export default function RootLayout({
           id="zanovetech-organization-schema"
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-        />
-        <Script
-          id="obasi-vera-faq-schema"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
         <Providers>
           <Header />

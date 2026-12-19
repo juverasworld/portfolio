@@ -18,6 +18,7 @@ const ProjectDetails = ({
   technologies,
   url,
   previewImage,
+  caseStudyHref,
   layoutType = 'default',
 }: ProjectDetailsProps) => {
   return (
@@ -52,6 +53,7 @@ const ProjectDetails = ({
           {name}
         </Typography>
         <Typography>{description}</Typography>
+        {caseStudyHref && <a href={caseStudyHref} className="font-medium underline underline-offset-4">Read project writeup</a>}
         <div className="flex flex-wrap gap-2">
           {technologies?.map((technology, index) => (
             <Tag key={index} label={technology} />

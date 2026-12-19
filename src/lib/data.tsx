@@ -90,6 +90,14 @@ export const NAV_LINKS = [
     label: "Contact",
     href: "#contact",
   },
+  {
+    label: "Writing",
+    href: "/writing",
+  },
+  {
+    label: "Profile",
+    href: "/about",
+  },
 ];
 
 export const SOCIAL_LINKS = [
@@ -250,11 +258,12 @@ export const PROJECTS: ProjectDetails[] = [
     url: "https://stakecut.com",
     previewImage: ProjectWingie,
     technologies: ["Nextjs", "Javascript", "TailwindCSS", "Redux"],
+    caseStudyHref: "/projects/stakecut",
   },
   
 
 {
-  name: "Hirealyze AI",
+  name: "Hirelyze AI",
   description:
     "An AI-powered resume analysis platform that helps job seekers improve their resumes for Applicant Tracking Systems (ATS), identify missing keywords, understand resume weaknesses, and receive actionable recommendations to increase their chances of landing interviews.",
   url: "https://hirelyze-ai.vercel.app/",
@@ -267,6 +276,7 @@ export const PROJECTS: ProjectDetails[] = [
     "AI Integration",
     "API Integration"
   ],
+  caseStudyHref: "/projects/hirelyze-ai",
 },
   {
   name: "Kudiplan",
@@ -275,6 +285,7 @@ export const PROJECTS: ProjectDetails[] = [
   url: "https://moneyscheduler-wmmy.vercel.app/",
   previewImage: ProjectKudiplan, // import your image at the top
   technologies: ["Html", "CSS","local storage", "TailwindCSS", "Redux"],
+  caseStudyHref: "/projects/kudiplan",
 },
    {
     name: "Digital Abundance",
@@ -291,6 +302,7 @@ export const PROJECTS: ProjectDetails[] = [
       "Redux Toolkit",
       "React Query",
     ],
+    caseStudyHref: "/projects/daba-school",
   },
     {
     name: "My Family Companion ",
